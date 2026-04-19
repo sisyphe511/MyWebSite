@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>你的名字 | 全栈开发工程师</title>
+    <meta name="description" content="你好，我是一名专注于构建高性能 Web 应用的全栈开发工程师，深耕 React、TypeScript 与 Node.js，探索 AI 工程化落地。这里是我的个人品牌站——赋范空间。" />
+    <meta property="og:title" content="你的名字 | 全栈开发工程师" />
+    <meta property="og:description" content="你好，我是一名专注于构建高性能 Web 应用的全栈开发工程师，深耕 React、TypeScript 与 Node.js，探索 AI 工程化落地。" />
+    <meta property="og:url" content="https://sisyphe511.github.io/MyWebSite/" />
+    <meta property="og:type" content="website" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          if (stored === 'dark' || (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
